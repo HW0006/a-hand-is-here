@@ -19,3 +19,7 @@ Orange-brown hues sit on the blue-yellow axis rather than the red-green axis,
 which makes this palette one of the friendlier color choices for people with
 red-green color blindness (deuteranopia/protanopia, the most common forms) —
 unlike palettes that rely on distinguishing red from green to convey meaning.
+
+---
+
+© 2026 Han Yu (Heidi) Wang · First published 2026-11-25 · License: MIT (see [LICENSE](LICENSE))
